@@ -14,24 +14,19 @@ window.COREX_SITE = {
   },
 
   links: {
-    download: 'https://modrinth.com/plugin/coreextractionx',
+    download: '#/releases',
     modrinth: 'https://modrinth.com/plugin/coreextractionx',
     github: 'https://github.com/IceWolf23X/CoreExtractionX-issues',
     issues: 'https://github.com/IceWolf23X/CoreExtractionX-issues/issues',
     official: 'https://wiki-coreextractionx.icewolf23x.dev/'
   },
 
+  // The public project ID scopes the API and browser cache.
   releases: {
-    provider: 'github',
-    owner: 'IceWolf23X',
-    repository: 'CoreExtractionX-website',
+    project: 'XqJAQuzD',
+    slug: 'coreextractionx',
     cacheMinutes: 15,
-    requestTimeoutMs: 10000,
-    maxPages: 10,
-    assetNames: {
-      paper: ['CoreExtractionX-*.jar'],
-      velocity: []
-    }
+    requestTimeoutMs: 10000
   },
 
   assets: {

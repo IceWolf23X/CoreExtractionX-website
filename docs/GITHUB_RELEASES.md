@@ -1,7 +1,5 @@
-# CoreExtractionX public release view
+# Public releases on Modrinth
 
-The browser release tab reads unauthenticated public metadata from `IceWolf23X/CoreExtractionX-website`. An empty release catalog is a valid current result and must be rendered honestly.
+The release catalog uses the public Modrinth project in `assets/js/data/site-config.js`. Each Paper download opens the matching Modrinth version. The browser never downloads JARs to populate the page. A failed or empty refresh preserves the last valid data.
 
-The main Download action points to <https://modrinth.com/plugin/coreextractionx>, where the current 2026.1.1 file is marked beta. The website release source does not replace Modrinth and does not infer stable status from a filename or internal descriptor.
-
-No browser credential is used. A generated offline release snapshot is optional and must represent only public website-repository releases. Creating or publishing a release remains a separate authorized operation.
+Run `node tools/build-releases.mjs .` and then `node tools/build-sitemap.mjs .` to refresh the bundled catalog and its HTML. The scheduled GitHub Actions workflow runs the same steps daily. Publishing a plugin version is a separate operation.

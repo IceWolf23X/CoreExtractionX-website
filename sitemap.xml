@@ -1,6 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://wiki-coreextractionx.icewolf23x.dev/</loc></url>
-  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/reference.html</loc></url>
   <url><loc>https://wiki-coreextractionx.icewolf23x.dev/privacy.html</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/overview/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/instructions/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/overview/introduction/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/overview/current-state/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/overview/features/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/overview/extraction-modes/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/getting-started/installation/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/getting-started/reload-and-restart/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/getting-started/faq/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/paper/config-yml/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/paper/ores-yml/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/paper/messages-yml/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/reference/commands-and-permissions/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/reference/safety-and-compatibility/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/reference/troubleshooting/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/reference/production-checklist/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/reference/support-policy/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/docs/reference/source-notes/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/features/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/features/block-replacement/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/features/extra-drops/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/features/drop-amounts/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/features/mining-policy/</loc></url>
+  <url><loc>https://wiki-coreextractionx.icewolf23x.dev/releases/</loc></url>
 </urlset>

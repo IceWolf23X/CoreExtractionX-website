@@ -4,12 +4,13 @@
     {
       "path": "",
       "title": "{{product}} | Mining rules and extra drops for Paper",
-      "description": "{{description}}"
+      "description": "Configure Minecraft ore replacement and bonus drops on Paper. Control Fortune, Silk Touch, world filters and permissions with YAML mining rules."
     },
     {
       "path": "reference.html",
       "title": "{{product}} — Full reference",
-      "description": "Complete {{product}} configuration, command, permission and setup reference."
+      "description": "Complete {{product}} configuration, command, permission and setup reference.",
+      "index": false
     },
     {
       "path": "privacy.html"

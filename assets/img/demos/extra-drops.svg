@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="592" viewBox="0 0 1056 592" role="img">
+<title>A sample coal reward</title>
+<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 48V0H48" stroke="#233246" fill="none"/></pattern></defs>
+<rect width="1056" height="592" fill="#0e1621"/><rect width="1056" height="592" fill="url(#grid)"/>
+<g fill="#f3f6fa" font-family="Arial, sans-serif" font-weight="700" text-anchor="middle">
+<text x="528" y="106" fill="#ece64b" font-size="60">A sample coal reward</text>
+<path d="M98 310H958" stroke="#ece64b" opacity=".68" stroke-width="5" stroke-dasharray="8 8"/>
+<g transform="translate(190 310)"><rect x="-121" y="-121" width="242" height="242" rx="32" fill="#19222e" stroke="#304050" stroke-width="3"/><g transform="translate(-88 -88) scale(11)"><path fill="#98a3b3" fill-rule="evenodd" d="M8 0l8 4v8l-8 4 -8 -4V4z"/><path fill="#fff" opacity=".3" d="M0 4l8 -4 8 4 -8 4z"/><path fill="#0c1525" opacity=".4" d="M8 8l8 -4v8l-8 4z"/><path fill="#796e89" d="M2 7h2v2H2zM4 10h2v2H4zM10 9h2v3h-2zM12 7h2v1h-2zM7 3h3v2H7z"/></g><text y="205" font-size="46">Coal ore</text></g>
+<g transform="translate(528 310)"><rect x="-121" y="-121" width="242" height="242" rx="32" fill="#19222e" stroke="#304050" stroke-width="3"/><g transform="translate(-88 -88) scale(11)"><path fill="#796e89" fill-rule="evenodd" d="M5 1h6v2h2v2h2v6h-2v2h-2v2H5v-2H3v-2H1V5h2V3h2z"/><clipPath id="crop528"><path d="M5 1h6v2h2v2h2v6h-2v2h-2v2H5v-2H3v-2H1V5h2V3h2z"/></clipPath><g clip-path="url(#crop528)"><path d="M-1 16L16 -1V16z" fill="#000" opacity=".18"/><path d="M0 9L9 0H0zM10 0h3L0 13v-3z" fill="#fff" opacity=".42"/></g></g><text y="205" font-size="46">Base loot</text></g>
+<g transform="translate(866 310)"><rect x="-121" y="-121" width="242" height="242" rx="32" fill="#19222e" stroke="#304050" stroke-width="3"/><g transform="translate(-88 -88) scale(11)"><path fill="#8de97c" fill-rule="evenodd" d="M5 1h6v2h2v2h2v6h-2v2h-2v2H5v-2H3v-2H1V5h2V3h2z"/><clipPath id="crop866"><path d="M5 1h6v2h2v2h2v6h-2v2h-2v2H5v-2H3v-2H1V5h2V3h2z"/></clipPath><g clip-path="url(#crop866)"><path d="M-1 16L16 -1V16z" fill="#000" opacity=".18"/><path d="M0 9L9 0H0zM10 0h3L0 13v-3z" fill="#fff" opacity=".42"/></g></g><text y="205" font-size="46">Bonus</text></g>
+</g>
+</svg>

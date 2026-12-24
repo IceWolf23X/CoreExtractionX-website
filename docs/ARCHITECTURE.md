@@ -12,6 +12,12 @@ CoreExtractionX-plugin/src/main/resources (three allow-listed YAML files)
   -> assets/js/generated/config-files.js
 ```
 
-The browser never receives a private token. GitHub Releases are read from the public website repository and may be empty; the primary download link is Modrinth. Legacy root pages run `assets/js/legacy-routes.js` to preserve old page and section bookmarks.
+The browser never receives a private token. The public catalog and download destinations come from Modrinth. Legacy root pages run `assets/js/legacy-routes.js` to preserve old page and section bookmarks.
 
 Runtime data, the plugin descriptor, logs, JARs, archives and credentials are outside the public-data pipeline.
+
+## Public routes and offline use
+
+Run `node tools/build-sitemap.mjs .` after rebuilding bundles. The public page generator writes static HTML under `docs/`, `features/` and `releases/` and refreshes the landing and reference markup. Commit these outputs for root-based GitHub Pages. The deployment artifact includes only generated directory indexes, never internal Markdown.
+
+The browser maps known wiki hashes to the corresponding directory and heading on HTTP. Local file previews retain hash routing from `index.html`. The reference combines all articles offline. The interactive Releases page reads public Modrinth versions and uses the latest valid cached or bundled catalog on failure.

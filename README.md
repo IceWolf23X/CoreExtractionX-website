@@ -14,6 +14,9 @@ From this directory:
 node tools/sync-plugin-configs.mjs ../plugin .
 node tools/build-config-bundle.mjs .
 node tools/build-docs-bundle.mjs .
+node tools/build-page-meta.mjs .
+node tools/build-privacy-page.mjs .
+node tools/build-sitemap.mjs .
 node tests/validate-theme.mjs
 node --test tests/*.test.mjs tests/*.test.cjs
 ```
@@ -22,7 +25,7 @@ The sync command copies only the three allow-listed defaults from `../plugin/src
 
 ## Editing map
 
-- `assets/js/data/site-config.js`: public identity, links, logo, palette and release repository.
+- `assets/js/data/site-config.js`: public identity, links, logo, palette and Modrinth project settings.
 - `assets/js/data/landing-content.js`: landing sections and product copy.
 - `assets/js/data/docs-content.js`: documentation catalog and navigation hints.
 - `assets/content/docs/**/*.html`: independently editable article prose.
@@ -30,10 +33,12 @@ The sync command copies only the three allow-listed defaults from `../plugin/src
 - `assets/js/legacy-routes.js` and legacy root HTML: old URL/bookmark compatibility.
 - `SETUP.md`: complete local, sync and validation workflow.
 
-The primary Download action uses Modrinth. The GitHub Releases view reads public releases from `IceWolf23X/CoreExtractionX-website` and may accurately show an empty catalog. No token is exposed to the browser.
+Review the [release notes](https://wiki-coreextractionx.icewolf23x.dev/releases/) for the build that matches your server.
 
 Do not publish or link the private plugin descriptor, server data, credentials or private repository content. Optional private-source automation remains disabled until a repository-scoped read token is configured by the repository owner.
 
-## Privacy and sitemap
+## Public pages and search indexing
 
-See [Privacy and crawl-discovery maintenance](docs/PRIVACY_AND_SEO.md) for editable notice content, controller/contact, canonical page inventory and required generation checks.
+The homepage, feature guides, wiki articles, privacy notice and release catalog have individual URLs and initial HTML. The sitemap builder regenerates the directory indexes and lists canonical pages only. Keep the generated HTML alongside the data files for branch-based Pages.
+
+The [release catalog](https://wiki-coreextractionx.icewolf23x.dev/releases/) reads public Modrinth metadata. Each download opens the version on Modrinth. An unavailable or empty response keeps the last valid catalog. See [SETUP.md](SETUP.md) for snapshot refreshes, the privacy notice and verification.

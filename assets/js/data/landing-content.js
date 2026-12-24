@@ -4,7 +4,7 @@ window.COREX_LANDING = {
 
   header: {
     nav: [
-      { label: 'Features', href: '#/features', nav: 'features' },
+      { label: 'Features', href: 'features/', nav: 'features' },
       { label: 'Setup', href: '#/setup', nav: 'setup' },
       { label: 'Documentation', href: '#/docs/overview', nav: 'docs', docsLink: true },
       { label: 'FAQ', href: '#/faq', nav: 'faq' },
@@ -20,7 +20,7 @@ window.COREX_LANDING = {
     ],
     description: 'Replace configured mined blocks while preserving natural drops, or keep vanilla breaking and add a precisely controlled extra item.',
     actions: [
-      { label: 'Download on Modrinth', linkKey: 'download', icon: 'arrow', style: 'primary', external: true },
+      { label: 'Get CoreExtractionX', linkKey: 'download', icon: 'arrow', style: 'primary' },
       { label: 'Explore the docs', href: '#/docs/overview', icon: 'book', docsLink: true }
     ],
     platforms: ['Paper 1.21.11+', 'Java 21', 'Version 2026.1.1'],
@@ -164,7 +164,7 @@ window.COREX_LANDING = {
     title: ['Choose the source block.', 'Make the outcome explicit.'],
     description: 'Download the current build, generate the defaults and validate your rules on a staging world.',
     actions: [
-      { label: 'Download on Modrinth', linkKey: 'download', icon: 'arrow', style: 'primary', external: true },
+      { label: 'Get CoreExtractionX', linkKey: 'download', icon: 'arrow', style: 'primary' },
       { label: 'Read the setup guide', href: '#/docs/getting-started/installation' }
     ]
   },
@@ -182,4 +182,112 @@ window.COREX_LANDING = {
     copyright: '© 2026 CoreExtractionX · A CoreX plugin by IceWolf23X.',
     scopeLink: { label: 'Documentation scope', href: '#/docs/reference/source-notes' }
   }
+};
+
+// Product-specific feature routes, diagrams and media.
+window.COREX_LANDING.showcase = {
+  "source": "https://raw.githubusercontent.com/IceWolf23X/CoreX-Badges/main/gifs/",
+  "charts": "https://icewolf23x.github.io/CoreX-Badges/coreextractionx/",
+  "demo": "CoreExtractionX",
+  "width": 960,
+  "height": 360,
+  "alt": "CoreExtractionX animated logo and wordmark",
+  "title": "Minecraft mining features",
+  "summary": "Compare ore replacement, extra drops, Fortune calculations and Silk Touch rules for survival mining on Paper.",
+  "intro": "Choose what stays in the world and what lands at the player’s feet. Each enabled source block has its own rule in ores.yml.",
+  "groups": [
+    [
+      "Configure mining",
+      [
+        "Global settings",
+        "paper/config-yml"
+      ],
+      [
+        "Block rules",
+        "paper/ores-yml"
+      ],
+      [
+        "Messages",
+        "paper/messages-yml"
+      ]
+    ],
+    [
+      "Check a rule",
+      [
+        "Commands and permissions",
+        "reference/commands-and-permissions"
+      ],
+      [
+        "Troubleshooting",
+        "reference/troubleshooting"
+      ],
+      [
+        "Production checklist",
+        "reference/production-checklist"
+      ]
+    ]
+  ],
+  "features": [
+    {
+      "slug": "block-replacement",
+      "title": "Ore block replacement",
+      "summary": "Keep a mine wall intact after extraction by replacing an ore with a configured block and calculating drops from the original ore.",
+      "example": "Set a diamond ore rule to REPLACEMENT with stone as the replacement. With a suitable pickaxe, the player receives the ore’s natural drops and sees stone where the ore was.",
+      "integration": "The plugin calculates loot with the held tool, damages it once and can return captured XP. Check unsuitable tools too. A rule can replace an ore even if the tool earns no loot.",
+      "docs": [
+        "overview/extraction-modes",
+        "paper/ores-yml"
+      ],
+      "related": "extra-drops",
+      "demo": "block-replacement",
+      "height": 592,
+      "alt": "Replacing diamond ore — Ore, Stone, Loot"
+    },
+    {
+      "slug": "extra-drops",
+      "title": "Adding bonus drops",
+      "summary": "Use DROP mode to add a reward after Paper generates the ordinary mining loot, leaving vanilla tool damage and XP in place.",
+      "example": "Try a coal ore rule that adds one emerald. With a suitable pickaxe and no Silk Touch, coal drops as usual. The extra emerald appears when the matching drop event is processed.",
+      "integration": "A matching event must reach the plugin for the bonus to spawn. Test protected regions before launch because an earlier cancellation can stop the reward.",
+      "docs": [
+        "overview/extraction-modes",
+        "reference/safety-and-compatibility"
+      ],
+      "related": "drop-amounts",
+      "demo": "extra-drops",
+      "height": 592,
+      "alt": "A sample coal reward — Coal ore, Base loot, Bonus"
+    },
+    {
+      "slug": "drop-amounts",
+      "title": "Fortune and drop amounts",
+      "summary": "Set fixed or random rewards, cap Fortune bonuses, or match the initial or current amount of generated loot.",
+      "example": "Suppose a RANDOM rule rolls two items. With Fortune II and the multiplier enabled, that gives six. A cap of five leaves the player with five bonus items.",
+      "integration": "If another plugin edits the drop event, MATCH_DROPS follows the quantity first observed at LOWEST. MATCH_QUANTITY uses the quantity at HIGHEST when CoreExtractionX handles the event.",
+      "docs": [
+        "overview/extraction-modes",
+        "paper/ores-yml"
+      ],
+      "related": "mining-policy",
+      "demo": "drop-amounts",
+      "height": 592,
+      "alt": "Fortune II with a cap — Roll 2, Triple 6, Cap 5"
+    },
+    {
+      "slug": "mining-policy",
+      "title": "Mining permissions and Silk Touch",
+      "summary": "Choose which survival players can trigger extraction in each world and how Silk Touch changes an eligible break.",
+      "example": "Use a rule permission to reserve a valuable ore bonus for miners. With the vanilla fallback, other players can still mine the ore normally. Choose DENY to cancel the break instead.",
+      "integration": "A nonblank rule permission takes priority over the global setting. A Silk Touch override can also send the break back to vanilla handling or cancel it. Test both outcomes with a non-admin account.",
+      "docs": [
+        "overview/features",
+        "paper/config-yml",
+        "reference/commands-and-permissions"
+      ],
+      "related": "block-replacement",
+      "demo": "mining-policy",
+      "height": 592,
+      "alt": "Checks before extraction — World, Access, Tool"
+    }
+  ]
 };
